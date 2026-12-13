@@ -210,7 +210,7 @@ const readme = `<div align="center">
 
 <br/>
 
-[web: mahammadanish.me](https://mahammadanish.me) · [linkedin: in/mahammad-anish](https://linkedin.com/in/mahammad-anish-41aa70314) · [x: @anish_ne](https://x.com/anish_ne) · [mail: anish130905@gmail.com](mailto:anish130905@gmail.com)
+[Website](https://mahammadanish.me) · [LinkedIn](https://linkedin.com/in/mahammad-anish-41aa70314) · [X](https://x.com/anish_ne) · [Email](mailto:anish130905@gmail.com)
 
 </div>
 `;
